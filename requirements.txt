@@ -1,0 +1,37 @@
+# Core
+numpy
+matplotlib
+pandas
+
+# Jupyter environment
+jupyterlab
+
+# OpenStreetMap tools
+osmnx
+networkx
+
+# Reinforcement Learning
+tensorflow
+gymnasium
+
+# Optional: for routing or geometry
+shapely
+geopandas
+
+# Optional: tuning/optimization
+deap
+
+# Optional: progress bars
+tqdm
+
+# Optional: visual dashboards
+plotly
+
+# For saving/loading models
+joblib
+
+
+# For gifs
+imageio
+ipython
+torch
